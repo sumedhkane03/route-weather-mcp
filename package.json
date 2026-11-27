@@ -1,0 +1,23 @@
+{
+  "name": "route-weather-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that checks National Weather Service alerts and forecasts along a driving route",
+  "type": "module",
+  "bin": {
+    "route-weather-mcp": "dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "tsc -p . && node --test dist/test/",
+    "start": "node dist/server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.3"
+  }
+}
