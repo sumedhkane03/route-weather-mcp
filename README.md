@@ -63,5 +63,5 @@ The route tests use a fake `fetch`, so they don't depend on the live API or the 
 
 ## How this was built
 
-I wrote this with Claude Code as a pair programmer, the same way I write most code day to day: I chose the problem and the
-design, and reviewed and tested what it produced.
+I built this with Claude Code as a pair programmer, the same way I write most code day to day, and reviewed and tested what
+it produced. The problem comes from my day job: dispatchers asking about weather along a load's route.
